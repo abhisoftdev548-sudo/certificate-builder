@@ -7,9 +7,10 @@
   <title>Verification Result - PDSCT</title>
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/verify.css">
+  <link rel="stylesheet" href="assets/css/share.css">
 </head>
 <body>
-  <header><a href="index.html"><img src="assets/images/logo.svg" alt="PDSCT" width="150" height="40"></a></header>
+  <header><a href="index.html"><img src="assets/images/logo.png" alt="Pt. Devrabhakar Shastri College logo" width="96" height="96" style="object-fit:contain"></a></header>
   <main>
     <h1>Certificate verification</h1>
     <section id="result" class="result" aria-live="polite" hidden>
@@ -17,6 +18,19 @@
       <p id="result-message"></p>
       <dl id="result-details"></dl>
       <button id="retry" type="button" hidden>Try again</button>
+    </section>
+    <section id="share" class="share" hidden>
+      <h2>Share this certificate</h2>
+      <a id="linkedin-link" class="share-btn linkedin" target="_blank" rel="noopener noreferrer">Add to LinkedIn</a>
+      <button id="copy-link" type="button" class="share-btn">Copy verification URL</button>
+      <p id="share-status" role="status"></p>
+      <input id="share-url" readonly hidden aria-label="Verification URL">
+      <label for="caption">Your caption (you can edit it)</label>
+      <textarea id="caption" rows="9"></textarea>
+      <button id="copy-caption" type="button" class="share-btn">Copy caption</button>
+      <button id="reset-caption" type="button" class="share-btn secondary">Reset caption</button>
+      <p id="caption-status" role="status"></p>
+      <p class="share-note">Optional. You review and save it in your own LinkedIn account. This site never asks for your password.</p>
     </section>
     <noscript><p>Please turn on JavaScript to verify a certificate.</p></noscript>
     <form id="verify-form" novalidate>
@@ -29,6 +43,8 @@
   <footer>PDSCT certificate verification</footer>
   <script src="assets/js/api.js"></script>
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/caption.js"></script>
+  <script src="assets/js/share.js"></script>
   <script src="assets/js/verify.js"></script>
 </body>
 </html>
