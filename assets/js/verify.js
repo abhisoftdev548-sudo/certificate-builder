@@ -10,6 +10,7 @@
   // Only textContent is used, so sheet data can never run as HTML.
   function show(state, title, message) {
     box.hidden = false;
+    Share.hide();
     box.className = 'result ' + state;
     document.getElementById('result-title').textContent = title;
     document.getElementById('result-message').textContent = message;
@@ -52,6 +53,7 @@
     addDetail('Issue date', formatDate(c.issueDate));
     addDetail('Issued by', c.organizationName);
     addDetail('Certificate ID', data.certificateId);
+    if (data.status === 'VALID') Share.show(data);
   }
 
   function check() {

@@ -1,0 +1,9 @@
+.share { background: #fff; padding: 20px; border-radius: 10px; margin-top: 20px; }
+.share h2 { margin-top: 0; font-size: 1.2rem; color: #1f3a5f; }
+.share-btn { display: block; width: 100%; margin-top: 12px; padding: 12px; border-radius: 6px; text-align: center; font-size: 1rem; }
+.share-btn.linkedin { background: #0a66c2; color: #fff; text-decoration: none; }
+#share-url { margin-top: 4px; }
+.share-note { font-size: .85rem; color: #666; margin-bottom: 0; }
+.share label { margin-top: 20px; }
+#caption { width: 100%; padding: 12px; font: inherit; border: 1px solid #99a4b3; border-radius: 6px; resize: vertical; }
+.share-btn.secondary { background: #fff; color: #1f3a5f; border: 1px solid #1f3a5f; }
