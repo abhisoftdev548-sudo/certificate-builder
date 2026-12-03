@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>PDSCT Certificate Verification</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header><a href="index.html"><img src="assets/images/logo.svg" alt="PDSCT" width="150" height="40"></a></header>
+  <main>
+    <h1>Verify a PDSCT certificate</h1>
+    <p>Scan the QR code on the certificate, or type its Certificate ID below.</p>
+    <form id="verify-form" novalidate>
+      <label for="cert-id">Certificate ID</label>
+      <input id="cert-id" name="id" placeholder="CERT-2026-0001-XXXXXX" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="40">
+      <button type="submit">Verify</button>
+      <p id="form-error" role="alert"></p>
+    </form>
+  </main>
+  <footer>PDSCT certificate verification</footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

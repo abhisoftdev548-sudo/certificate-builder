@@ -1,0 +1,7 @@
+.result { background: #fff; padding: 20px; border-radius: 10px; border-top: 8px solid #6b7280; }
+.result h2 { margin-top: 0; }
+.result.valid { border-color: #1b7f3b; } .valid h2 { color: #1b7f3b; }
+.result.revoked { border-color: #a4161a; } .revoked h2 { color: #a4161a; }
+.result.not-found { border-color: #b45309; } .not-found h2 { color: #b45309; }
+dt { font-size: .85rem; color: #666; margin-top: 12px; }
+dd { margin: 0; font-weight: 600; overflow-wrap: anywhere; }
